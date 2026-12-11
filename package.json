@@ -1,0 +1,25 @@
+{
+  "name": "echo-underground-ticket-gate",
+  "version": "1.0.0",
+  "private": true,
+  "description": "回响地下音乐厅：离线白名单票包验签终端 + 入场闸机放行台（fe-sec-072）",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "provision": "node scripts/provision.mjs",
+    "scan": "node scripts/leak-scan.mjs",
+    "perf": "node --expose-gc scripts/perf-check.mjs",
+    "serve": "node scripts/serve.mjs",
+    "pretest": "node scripts/build.mjs",
+    "test": "node --expose-gc --test test/",
+    "verify": "node scripts/verify-all.mjs",
+    "e2e": "node --test test/e2e.test.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.2",
+    "playwright": "^1.49.0"
+  }
+}
